@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<travelJournal>
+  <trip>
+    <place>Indore</place>
+    <country>India</country>
+    <description>Known for food and lively markets.</description>
+  </trip>
+  <trip>
+    <place>Jaipur</place>
+    <country>India</country>
+    <description>Known for forts, palaces and colourful culture.</description>
+  </trip>
+  <trip>
+    <place>Manali</place>
+    <country>India</country>
+    <description>A hill destination with beautiful mountain views.</description>
+  </trip>
+</travelJournal>

@@ -1,0 +1,76 @@
+/* Simple beginner-friendly CSS */
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: black;
+  margin: 20px;
+}
+header {
+  text-align: center;
+  background-color: #eaf2f8;
+  padding: 15px;
+  border: 1px solid #999;
+}
+nav { margin-top: 15px; }
+nav a {
+  color: blue;
+  margin: 0 8px;
+  text-decoration: underline;
+}
+nav a.active { font-weight: bold; }
+.container {
+  width: 90%;
+  max-width: 850px;
+  margin: 20px auto;
+}
+.hero, .card {
+  background-color: white;
+  border: 1px solid #999;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+.button, button {
+  background-color: #eaf2f8;
+  color: black;
+  border: 1px solid #555;
+  padding: 7px 12px;
+  cursor: pointer;
+}
+label { display: block; margin-top: 10px; }
+input, textarea {
+  display: block;
+  width: 98%;
+  max-width: 500px;
+  padding: 7px;
+  margin-top: 4px;
+  border: 1px solid #888;
+}
+.travel-grid, .gallery-grid { display: block; }
+.place {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px 0;
+}
+.gallery-grid figure { margin: 15px 0; }
+.gallery-grid img {
+  width: 250px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+footer {
+  text-align: center;
+  border-top: 1px solid #aaa;
+  margin-top: 25px;
+  padding: 10px;
+  font-size: 14px;
+}
+.saved-memory {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px 0;
+}
+@media (max-width: 600px) {
+  body { margin: 8px; }
+  nav a { display: inline-block; margin: 5px; }
+}

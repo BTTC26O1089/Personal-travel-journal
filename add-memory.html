@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Journal | Add Memory</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>Add a Travel Memory</h1><p>Write down a moment you want to remember.</p>
+  <nav>
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="travels.html">My Travels</a>
+    <a class="active" href="add-memory.html">Add Memory</a><a href="gallery.html">Gallery</a>
+  </nav>
+</header>
+<main class="container">
+  <section class="card">
+    <h2>Travel Memory Form</h2>
+    <form id="memoryForm">
+      <label for="place">Place name</label>
+      <input id="place" name="place" type="text" placeholder="Example: Udaipur" required>
+      <label for="date">Travel date</label>
+      <input id="date" name="date" type="date" required>
+      <label for="story">Your memory</label>
+      <textarea id="story" name="story" rows="5" placeholder="Write a few lines about your trip..." required></textarea>
+      <button type="submit">Save Memory</button>
+      <p id="formMessage" class="message" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<footer><p>Web Technology Lab | Project by Nalin Sursaut | BTTC26O1089</p></footer>
+</body>
+</html>
